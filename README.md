@@ -8,7 +8,7 @@ Scrape CoinGecko with a JSON API. This repo has working Python examples for Data
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [CoinGecko Coin Details](#coingecko-coin-details) | Get a cryptocurrency's details from its CoinGecko page, including price, rank, market cap, volume, price changes from 1h to 1y, 24h and all-time highs and lows, supply, contract addresses, links, categories and description. | $0.0022 | [https://dataguru.cc/apis/coingecko-coin-details/](https://dataguru.cc/apis/coingecko-coin-details/) |
+| [CoinGecko Coin Details](#coingecko-coin-details) | Get a cryptocurrency's details from its CoinGecko page, including price, rank, market cap, volume, price changes from 1h to 1y, 24h and all-time highs and lows, supply, contract addresses, links, categories and description. | $0.0018 | [https://dataguru.cc/apis/coingecko-coin-details/](https://dataguru.cc/apis/coingecko-coin-details/) |
 | [CoinGecko Coin Listings](#coingecko-coin-listings) | Get CoinGecko's ranked cryptocurrency list, optionally for one category, with each coin's price, market cap, 24h volume, supply, all-time high and low and 1h/24h/7d/30d/1y price changes in your chosen currency. | $0.0012 | [https://dataguru.cc/apis/coingecko-coin-listings/](https://dataguru.cc/apis/coingecko-coin-listings/) |
 
 ## Quick start
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a cryptocurrency's details from its CoinGecko page, including price, rank, market cap, volume, price changes from 1h to 1y, 24h and all-time highs and lows, supply, contract addresses, links, categories and description.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/coingecko/coins/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/coingecko-coin-details/
 - Documentation: https://dataguru.cc/documentation/coingecko-coin-details/

@@ -1,7 +1,7 @@
 """CoinGecko scraper API: requests example.
 
 Runs DataGuru's CoinGecko APIs and prints the JSON they return:
-  - CoinGecko Coin Details: $0.0022 per successful request ($2.20 per 1,000)
+  - CoinGecko Coin Details: $0.0018 per successful request ($1.80 per 1,000)
   - CoinGecko Coin Listings: $0.0012 per successful request ($1.20 per 1,000)
 
 Setup:
