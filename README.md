@@ -45,7 +45,7 @@ Get a cryptocurrency's details from its CoinGecko page, including price, rank, m
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/coingecko/coins/details`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/coingecko-coin-details/
 - Documentation: https://dataguru.cc/documentation/coingecko-coin-details/
 
@@ -193,7 +193,7 @@ Get CoinGecko's ranked cryptocurrency list, optionally for one category, with ea
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/coingecko/coins/listings`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/coingecko-coin-listings/
 - Documentation: https://dataguru.cc/documentation/coingecko-coin-listings/
 
